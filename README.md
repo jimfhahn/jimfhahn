@@ -1,3 +1,3 @@
 ### 
 
-Jim Hahn, PhD, is an information scientist specializing in computational linked data, and the human-centered design of AI systems. He earned his PhD in Information Sciences from the University of Illinois Urbana-Champaign (UIUC) in 2026.
+Information scientist specializing in linked data and the human-centered design of AI systems.
